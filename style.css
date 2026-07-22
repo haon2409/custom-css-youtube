@@ -1,0 +1,5 @@
+/* Luôn mở rộng độ rộng của thanh trượt âm lượng */
+.ytp-volume-panel {
+  width: 52px !important;
+  opacity: 1 !important;
+}
